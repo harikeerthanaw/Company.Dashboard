@@ -22,7 +22,6 @@
 
         .logo {
             width: 15%;
-            margin: auto;
 
             img {
                 height: 120px;
@@ -36,8 +35,8 @@
         }
 
         .search {
-            width: 50%;
-            padding-left: 100px;
+            width: 45%;
+            padding-left: 0;
 
             input {
                 margin: 3vh auto;
@@ -448,8 +447,9 @@
 }
 
 
-.logout {
+.logout-page {
     min-height: 100vh;
+    height: auto;
     width: 100%;
     display: flex;
     justify-content: center;

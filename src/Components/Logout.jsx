@@ -60,7 +60,7 @@ const Logout = () => {
   }
 
   return (
-    <div className='logout'>
+    <div className='logout-page'>
 
       <div className="box">
         <h1>Company Dashboard</h1>
