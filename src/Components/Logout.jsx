@@ -40,7 +40,7 @@ const Logout = () => {
 
     try {
       let response = await axios.post(
-        ` https://company-dashboard-bo2l.onrender.com/loginDetails`,
+       `https://company-dashboard-bo2l.onrender.com/loginDetails`,
         initial
       )
 
