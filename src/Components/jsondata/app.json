@@ -722,6 +722,13 @@
       "Email": "manu@gmial.com",
       "Password": "jkadbabNDBNadb",
       "id": "F7RfqD2yb1w"
+    },
+    {
+      "Role": "User",
+      "UserName": "hk",
+      "Email": "harikeerthana@gamil.com",
+      "Password": "jkadbabNDBNadb",
+      "id": "SJ8l9tV2Cyk"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
