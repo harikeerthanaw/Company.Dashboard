@@ -8,7 +8,7 @@ const Index = () => {
     let [search, setSearch] = useState('')
 
     let fetchApi = async () => {
-        let response = await axios.get(`http://localhost:4000/details`)
+        let response = await axios.get(` https://company-dashboard-bo2l.onrender.com/details`)
         setApiData(response.data)
     }
 

@@ -13,7 +13,7 @@ const ListedUsers = () => {
    let [apidata , setApiData] =useState([])
 
   let fetchApi=async()=>{
-     let response=await axios.get(`http://localhost:4000/saved-users`)
+     let response=await axios.get(` https://company-dashboard-bo2l.onrender.com/saved-users`)
      setApiData(response.data)
   }
   
@@ -27,7 +27,7 @@ const ListedUsers = () => {
    let handelDel=async(id)=>{
    let conf= window.confirm(`Do want to remove the user from Saved`)
    if(conf===true){
-    await axios.delete(`http://localhost:4000/saved-users/${id}`)
+    await axios.delete(` https://company-dashboard-bo2l.onrender.com/saved-users/${id}`)
     toast.success('Removed from Saved',{autoClose:1500})
    }
    else{

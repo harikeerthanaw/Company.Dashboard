@@ -9,7 +9,7 @@ const Admin =() => {
     let [initial , setUpdated] =useState([])
 
    let handelLogin=async()=>{
-    let response=await axios.get(`http://localhost:4000/loginDetails`)
+    let response=await axios.get(` https://company-dashboard-bo2l.onrender.com/loginDetails`)
     setUpdated(response.data)
 }
 useEffect(()=>{

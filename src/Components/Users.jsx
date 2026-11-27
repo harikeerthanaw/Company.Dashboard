@@ -9,7 +9,7 @@ const Users = () => {
 
   let [apidata, setApiData] = useState({})
   let fetchApi = async () => {
-    let response = await axios.get(`http://localhost:4000/details/${id}`)
+    let response = await axios.get(` https://company-dashboard-bo2l.onrender.com/details/${id}`)
     setApiData(response.data)
   }
 
@@ -25,7 +25,7 @@ const Users = () => {
   let saved = async (id) => {
     let conf = window.confirm(`Do you want to Save the User`)
     if (conf === true) {
-      let Api = await axios.post(`http://localhost:4000/saved-users`, apidata)
+      let Api = await axios.post(` https://company-dashboard-bo2l.onrender.com/saved-users`, apidata)
       toast.success('Successfully Saved', { autoClose: 1500 })
     }
     else {

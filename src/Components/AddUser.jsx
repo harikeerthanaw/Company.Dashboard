@@ -62,7 +62,7 @@ const AddUser = () => {
         e.preventDefault()
 
         try {
-            await axios.post('http://localhost:4000/details', initial)
+            await axios.post(' https://company-dashboard-bo2l.onrender.com/details', initial)
 
             toast.success('User Added Successfully', { autoClose: 1500 })
 
